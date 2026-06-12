@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Alessa ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#ffb6d9,#ffd6ea,#d7c3ff);
+    min-height:100vh;
+    overflow-x:hidden;
+    color:white;
+}
+
+.hearts{
+    position:fixed;
+    width:100%;
+    height:100%;
+    pointer-events:none;
+    z-index:1;
+}
+
+.heart{
+    position:absolute;
+    color:rgba(255,255,255,.4);
+    animation:float 10s linear infinite;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(100vh);
+        opacity:0;
+    }
+    20%{
+        opacity:1;
+    }
+    to{
+        transform:translateY(-100px);
+        opacity:0;
+    }
+}
+
+.container{
+    position:relative;
+    z-index:2;
+    max-width:1200px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.title{
+    font-family:'Pacifico',cursive;
+    font-size:4rem;
+    text-shadow:0 0 20px rgba(255,255,255,.5);
+}
+
+.subtitle{
+    margin-top:15px;
+    font-size:1.2rem;
+    opacity:.9;
+}
+
+.glass{
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(20px);
+    border:1px solid rgba(255,255,255,.2);
+    border-radius:30px;
+    padding:35px;
+    margin:30px auto;
+    box-shadow:0 8px 30px rgba(0,0,0,.15);
+}
+
+.counter{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:20px;
+}
+
+.time-box{
+    min-width:120px;
+}
+
+.number{
+    font-size:2.5rem;
+    font-weight:700;
+}
+
+.label{
+    font-size:.9rem;
+    opacity:.8;
+}
+
+.infinity{
+    font-size:4rem;
+    margin-top:15px;
+    animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+    0%,100%{
+        transform:scale(1);
+    }
+    50%{
+        transform:scale(1.15);
+    }
+}
+
+.message{
+    font-size:1.15rem;
+    line-height:2;
+    text-align:center;
+}
+
+.highlight{
+    color:#fff7c2;
+    font-weight:700;
+}
+
+.music{
+    text-align:center;
+}
+
+.music h2{
+    margin-bottom:20px;
+}
+
+footer{
+    text-align:center;
+    margin-top:50px;
+    opacity:.8;
+}
+
+.cool-star{
+    position:absolute;
+    width:3px;
+    height:3px;
+    background:white;
+    border-radius:50%;
+    animation:twinkle 2s infinite;
+}
+
+@keyframes twinkle{
+    50%{
+        opacity:.2;
+    }
+}
+
+@media(max-width:768px){
+    .title{
+        font-size:2.8rem;
+    }
+
+    .number{
+        font-size:2rem;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<div class="container">
+
+    <section class="hero">
+        <h1 class="title">Alessa ❤️</h1>
+        <p class="subtitle">
+            Feliz Dia dos Namorados, meu amor.
+        </p>
+    </section>
+
+    <section class="glass">
+        <h2 style="text-align:center;">⏳ Nossa História</h2>
+
+        <div class="counter">
+
+            <div class="time-box">
+                <div class="number" id="days">0</div>
+                <div class="label">Dias</div>
+            </div>
+
+            <div class="time-box">
+                <div class="number" id="hours">0</div>
+                <div class="label">Horas</div>
+            </div>
+
+            <div class="time-box">
+                <div class="number" id="minutes">0</div>
+                <div class="label">Minutos</div>
+            </div>
+
+            <div class="time-box">
+                <div class="number" id="seconds">0</div>
+                <div class="label">Segundos</div>
+            </div>
+
+        </div>
+
+        <div style="text-align:center;">
+            <div class="infinity">∞</div>
+            <p>E continuando para sempre...</p>
+        </div>
+
+    </section>
+
+    <section class="glass">
+        <h2 style="text-align:center; margin-bottom:20px;">
+            💌 Para Você
+        </h2>
+
+        <p class="message">
+            Alessa,
+
+            desde <span class="highlight">23 de outubro de 2023</span>,
+            minha vida ficou muito mais bonita.
+
+            Você tem esse jeito único que mistura delicadeza,
+            carinho e fofura com uma personalidade incrível e
+            um lado cool que me faz admirar você todos os dias.
+
+            Cada conversa, cada abraço, cada risada e cada
+            momento ao seu lado virou uma lembrança especial
+            que eu guardo com todo carinho.
+
+            Você é uma das melhores partes da minha vida,
+            e sou extremamente feliz por poder compartilhar
+            meus dias com você.
+
+            Quero continuar criando memórias,
+            vivendo aventuras, realizando sonhos
+            e construindo uma história linda ao seu lado.
+
+            E se existe algo que tenho certeza,
+            é que meu amor por você cresce um pouco mais
+            a cada dia.
+
+            Feliz Dia dos Namorados, meu amor.
+
+            ❤️
+        </p>
+    </section>
+
+    <section class="glass music">
+
+        <h2>🎵 Nossa Música</h2>
+
+        <p style="margin-bottom:20px;">
+            "Your Eyes" — Destroy Lonely
+        </p>
+
+        <!-- Substitua pelo embed oficial -->
+        <iframe
+            style="border-radius:12px"
+            src=""
+            width="100%"
+            height="152"
+            frameBorder="0"
+            allowfullscreen=""
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+        </iframe>
+
+        <p style="margin-top:10px; opacity:.8;">
+            Adicione aqui o player oficial do Spotify ou YouTube.
+        </p>
+
+    </section>
+
+    <footer>
+        Feito com ❤️ para Alessa
+    </footer>
+
+</div>
+
+<script>
+
+const startDate = new Date("2023-10-23T00:00:00");
+
+function updateCounter(){
+
+    const now = new Date();
+
+    const diff = now - startDate;
+
+    const days = Math.floor(diff / (1000*60*60*24));
+    const hours = Math.floor((diff/(1000*60*60)) % 24);
+    const minutes = Math.floor((diff/(1000*60)) % 60);
+    const seconds = Math.floor((diff/1000) % 60);
+
+    document.getElementById("days").textContent = days;
+    document.getElementById("hours").textContent = hours;
+    document.getElementById("minutes").textContent = minutes;
+    document.getElementById("seconds").textContent = seconds;
+}
+
+setInterval(updateCounter,1000);
+updateCounter();
+
+function createHeart(){
+
+    const heart = document.createElement("div");
+
+    heart.classList.add("heart");
+    heart.innerHTML = "❤";
+
+    heart.style.left = Math.random()*100 + "%";
+    heart.style.fontSize = (Math.random()*20+10)+"px";
+
+    document.getElementById("hearts").appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },10000);
+}
+
+setInterval(createHeart,500);
+
+</script>
+
+</body>
+</html>
